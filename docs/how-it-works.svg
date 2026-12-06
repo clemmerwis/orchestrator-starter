@@ -1,0 +1,180 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 1012" width="1000" height="1012" role="img" aria-labelledby="t d">
+  <title id="t">How the orchestrator works</title>
+  <desc id="d">One sitting in five steps on the left: you type /orch, a script reads the files, Claude gives a brief, you talk and it works, Claude writes things down. On the right, the markdown files that are the memory: one goal, one area, and the files for all goals. Below, the four rules that keep it working.</desc>
+  <defs>
+    <marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto">
+      <path d="M0 0L10 5L0 10z" fill="#57606a"/>
+    </marker>
+    <linearGradient id="both" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0.5" stop-color="#0f766e"/>
+      <stop offset="0.5" stop-color="#c2410c"/>
+    </linearGradient>
+    <style>
+      text { font-family: 'Segoe UI', -apple-system, 'Helvetica Neue', Arial, sans-serif; fill: #1f2328; }
+      .h1 { font-size: 28px; font-weight: 700; }
+      .sub { font-size: 15px; fill: #59636e; }
+      .h2 { font-size: 16px; font-weight: 700; }
+      .card { fill: #ffffff; stroke: #d0d7de; stroke-width: 1; }
+      .num { font-size: 15px; font-weight: 700; fill: #ffffff; text-anchor: middle; }
+      .role { font-size: 11px; font-weight: 700; letter-spacing: 0.7px; }
+      .title { font-size: 15px; font-weight: 700; }
+      .body { font-size: 12.5px; fill: #3d444d; }
+      .mono { font-family: Consolas, 'SFMono-Regular', Menlo, monospace; }
+      .file { font-family: Consolas, 'SFMono-Regular', Menlo, monospace; font-size: 12.5px; font-weight: 700; }
+      .path { font-family: Consolas, 'SFMono-Regular', Menlo, monospace; font-size: 11.5px; fill: #59636e; text-anchor: end; }
+      .muted { fill: #59636e; }
+      .key { font-size: 12.5px; font-weight: 700; fill: #9a3412; }
+      .lbl { font-size: 11.5px; fill: #57606a; text-anchor: middle; }
+      .line { stroke: #57606a; stroke-width: 1.5; fill: none; }
+      .rt { font-size: 13.5px; font-weight: 700; }
+    </style>
+  </defs>
+
+  <rect width="1000" height="1012" fill="#fbfaf7"/>
+
+  <!-- header -->
+  <text x="40" y="56" class="h1">How the orchestrator works</text>
+  <text x="40" y="84" class="sub">Claude Code forgets everything when a session ends. These files remember, and <tspan class="mono">/orch</tspan> reads them back.</text>
+
+  <text x="80" y="134" class="h2">One sitting</text>
+  <text x="510" y="134" class="h2">The memory: plain markdown files</text>
+
+  <!-- step 1 -->
+  <g transform="translate(80,150)">
+    <rect width="370" height="96" rx="10" class="card"/>
+    <circle cx="30" cy="32" r="14" fill="#0f766e"/><text x="30" y="37" class="num">1</text>
+    <text x="56" y="27" class="role" fill="#0f766e" style="fill:#0f766e">YOU</text>
+    <text x="56" y="48" class="title">You type <tspan class="mono">/orch</tspan></text>
+    <text x="56" y="69" class="body"><tspan class="mono">/orch</tspan> everything&#160;&#160;&#160;·&#160;&#160;&#160;<tspan class="mono">/orch shop</tspan> one goal</text>
+    <text x="56" y="87" class="body"><tspan class="mono">/orch shop markets</tspan> one area of that goal</text>
+  </g>
+  <!-- step 2 -->
+  <g transform="translate(80,268)">
+    <rect width="370" height="96" rx="10" class="card"/>
+    <circle cx="30" cy="32" r="14" fill="#475569"/><text x="30" y="37" class="num">2</text>
+    <text x="56" y="27" class="role" style="fill:#475569">A SCRIPT, NO AI</text>
+    <text x="56" y="48" class="title">A script reads the files</text>
+    <text x="56" y="69" class="body">Where each goal stands, which dates are due,</text>
+    <text x="56" y="87" class="body">what waits on you, which files are too big.</text>
+  </g>
+  <!-- step 3 -->
+  <g transform="translate(80,386)">
+    <rect width="370" height="96" rx="10" class="card"/>
+    <circle cx="30" cy="32" r="14" fill="#c2410c"/><text x="30" y="37" class="num">3</text>
+    <text x="56" y="27" class="role" style="fill:#c2410c">CLAUDE</text>
+    <text x="56" y="48" class="title">You get a short brief</text>
+    <text x="56" y="69" class="body">Claude reads the goal's files and tells you</text>
+    <text x="56" y="87" class="body">where it stands and what waits on you.</text>
+  </g>
+  <!-- step 4 -->
+  <g transform="translate(80,504)">
+    <rect width="370" height="96" rx="10" class="card"/>
+    <circle cx="30" cy="32" r="14" fill="url(#both)"/><text x="30" y="37" class="num">4</text>
+    <text x="56" y="27" class="role"><tspan style="fill:#0f766e">YOU</tspan><tspan style="fill:#59636e"> + </tspan><tspan style="fill:#c2410c">CLAUDE</tspan></text>
+    <text x="56" y="48" class="title">You talk, it does the work</text>
+    <text x="56" y="69" class="body">One goal or one area at a time.</text>
+    <text x="56" y="87" class="body">Nothing ships until you say &quot;ship it&quot;.</text>
+  </g>
+  <!-- step 5 -->
+  <g transform="translate(80,622)">
+    <rect width="370" height="96" rx="10" class="card"/>
+    <circle cx="30" cy="32" r="14" fill="#c2410c"/><text x="30" y="37" class="num">5</text>
+    <text x="56" y="27" class="role" style="fill:#c2410c">CLAUDE, REMINDED EVERY TURN</text>
+    <text x="56" y="48" class="title">Claude writes it down</text>
+    <text x="56" y="69" class="body">Before the turn ends, each fact goes to its</text>
+    <text x="56" y="87" class="body">one home. A restore point is saved too.</text>
+  </g>
+
+  <!-- arrows down the steps -->
+  <path class="line" d="M265 249V265" marker-end="url(#arrow)"/>
+  <path class="line" d="M265 367V383" marker-end="url(#arrow)"/>
+  <path class="line" d="M265 485V501" marker-end="url(#arrow)"/>
+  <path class="line" d="M265 603V619" marker-end="url(#arrow)"/>
+  <!-- every turn: 5 back to 4 -->
+  <path class="line" d="M80 670C42 670 42 552 77 552" marker-end="url(#arrow)"/>
+  <text class="lbl" transform="translate(40,611) rotate(-90)">every turn</text>
+
+  <!-- reads / writes -->
+  <path class="line" d="M510 316H453" marker-end="url(#arrow)"/>
+  <text x="481" y="308" class="lbl">reads</text>
+  <path class="line" d="M510 434H453" marker-end="url(#arrow)"/>
+  <text x="481" y="426" class="lbl">reads</text>
+  <path class="line" d="M450 670H507" marker-end="url(#arrow)"/>
+  <text x="479" y="662" class="lbl">writes</text>
+
+  <!-- the files -->
+  <rect x="510" y="150" width="450" height="568" rx="12" fill="#f1f3f5" stroke="#d0d7de"/>
+
+  <g transform="translate(526,166)">
+    <rect width="418" height="226" rx="10" class="card"/>
+    <text x="16" y="22" class="role muted">ONE GOAL</text>
+    <text x="402" y="22" class="path">goals/G001-pottery-shop/</text>
+    <text x="16" y="48" class="file">PLAN.md</text>
+    <text x="136" y="48" class="body">opens with the NOW block:</text>
+    <rect x="16" y="60" width="386" height="74" rx="8" fill="#fff7ed" stroke="#fed7aa"/>
+    <text x="30" y="82" class="key">Stands</text><text x="140" y="82" class="body">where the goal is right now</text>
+    <text x="30" y="102" class="key">Next</text><text x="140" y="102" class="body">the next steps, in order</text>
+    <text x="30" y="122" class="key">Waiting on you</text><text x="140" y="122" class="body">what needs your decision</text>
+    <text x="16" y="160" class="file">KNOWLEDGE.md</text><text x="136" y="160" class="body">how to do it again: facts and steps</text>
+    <text x="16" y="184" class="file">LOG.md</text><text x="136" y="184" class="body">what happened, a line or two each</text>
+    <text x="16" y="208" class="file">GOAL.md</text><text x="136" y="208" class="body">why the goal exists, and its limits</text>
+  </g>
+
+  <g transform="translate(526,406)">
+    <rect width="418" height="112" rx="10" class="card"/>
+    <text x="16" y="22" class="role muted">ONE AREA OF A BUSY GOAL</text>
+    <text x="402" y="22" class="path">outreach/markets/</text>
+    <text x="16" y="48" class="file">NOTES.md</text><text x="136" y="48" class="body">its own NOW block and list of asks</text>
+    <text x="16" y="72" class="file">LOG.md</text><text x="136" y="72" class="body">what happened in this area</text>
+    <text x="16" y="97" class="body muted" style="font-style:italic">An area is made only when you say yes.</text>
+  </g>
+
+  <g transform="translate(526,532)">
+    <rect width="418" height="170" rx="10" class="card"/>
+    <text x="16" y="22" class="role muted">FOR ALL GOALS</text>
+    <text x="402" y="22" class="path">the top folder</text>
+    <text x="16" y="48" class="file">goal-index.md</text><text x="136" y="48" class="body">the list of goals</text>
+    <text x="16" y="72" class="file">DATES.md</text><text x="136" y="72" class="body">every dated commitment</text>
+    <text x="16" y="96" class="file">context.md</text><text x="136" y="96" class="body">who you are, how you like to work</text>
+    <text x="16" y="120" class="file">INBOX.md</text><text x="136" y="120" class="body">notes dropped by other sessions</text>
+    <text x="16" y="144" class="file">BACKBURNER.md</text><text x="136" y="144" class="body">parked thoughts</text>
+  </g>
+
+  <!-- between sittings -->
+  <rect x="40" y="742" width="920" height="62" rx="10" fill="none" stroke="#8c959f" stroke-dasharray="5 4"/>
+  <text x="500" y="768" text-anchor="middle" style="font-size:13.5px">Close the session whenever you like. Nothing runs while you are away.</text>
+  <text x="500" y="789" text-anchor="middle" style="font-size:13.5px">Next time, <tspan class="mono">/orch</tspan> starts again at step 1 and picks up from the files.</text>
+
+  <!-- rules -->
+  <text x="40" y="842" class="h2">The rules that keep it working</text>
+  <g transform="translate(40,858)">
+    <rect width="215" height="104" rx="10" class="card"/>
+    <text x="14" y="26" class="rt">One home per fact</text>
+    <text x="14" y="48" class="body">Each kind of fact lives in</text>
+    <text x="14" y="66" class="body">exactly one file. Other files</text>
+    <text x="14" y="84" class="body">point at it.</text>
+  </g>
+  <g transform="translate(275,858)">
+    <rect width="215" height="104" rx="10" class="card"/>
+    <text x="14" y="26" class="rt">NOW is rewritten</text>
+    <text x="14" y="48" class="body">It says where things stand,</text>
+    <text x="14" y="66" class="body">not what happened. History</text>
+    <text x="14" y="84" class="body">goes to the log.</text>
+  </g>
+  <g transform="translate(510,858)">
+    <rect width="215" height="104" rx="10" class="card"/>
+    <text x="14" y="26" class="rt">Files stay small</text>
+    <text x="14" y="48" class="body">They are read in full each</text>
+    <text x="14" y="66" class="body">time, so each has a size cap,</text>
+    <text x="14" y="84" class="body">checked by a script.</text>
+  </g>
+  <g transform="translate(745,858)">
+    <rect width="215" height="104" rx="10" class="card"/>
+    <text x="14" y="26" class="rt">You decide</text>
+    <text x="14" y="48" class="body">A question is asked once.</text>
+    <text x="14" y="66" class="body">Nothing ships without your</text>
+    <text x="14" y="84" class="body">&quot;ship it&quot;.</text>
+  </g>
+
+  <text x="500" y="992" text-anchor="middle" class="body muted">Your goals and notes are ignored by git and stay on your PC. The repository holds only the system.</text>
+</svg>

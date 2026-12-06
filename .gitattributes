@@ -1,0 +1,5 @@
+# PowerShell scripts keep their exact bytes: no line-ending or encoding translation.
+# Why: Windows PowerShell 5.1 reads a UTF-8 file without a byte-order mark as ANSI, which breaks any
+# script that holds a non-ASCII character. Scripts here are either pure ASCII or carry a BOM, and git
+# must never strip it.
+*.ps1 -text

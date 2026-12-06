@@ -1,0 +1,17 @@
+# Instance files: your own goals and notes. They stay on your machine and are never committed
+# (ORCHESTRATOR.md section 1). The repository holds only the system.
+/goals/
+/context.md
+/context-runbook.md
+/goal-index.md
+/DATES.md
+/INBOX.md
+/BACKBURNER.md
+.secrets.json
+
+# Runtime: the map of open sessions, and the local history of the instance files (bin\snapshot.ps1)
+/live-sessions/
+/.orch-history/
+
+# Your own Claude Code settings for this folder
+/.claude/settings.local.json

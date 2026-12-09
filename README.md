@@ -8,7 +8,7 @@ each of your goals (where it stands, what is next, what is waiting on you, how t
 fixed set of rules for reading and writing that place. You open a session, type `/orch`, and it knows
 where you left off. You close the session whenever you like. Nothing runs while you are away.
 
-![How the orchestrator works: one sitting, the files that are the memory, and the commands](docs/how-it-works.svg)
+![How the orchestrator works: one sitting, the files that are the memory, and the commands you type](docs/how-it-works.svg)
 
 ## What you need
 

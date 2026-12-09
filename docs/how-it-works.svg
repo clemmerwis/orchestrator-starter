@@ -1,6 +1,6 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 1060" width="1000" height="1060" role="img" aria-labelledby="t d">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 768" width="1000" height="768" role="img" aria-labelledby="t d">
   <title id="t">How the orchestrator works</title>
-  <desc id="d">One sitting: you type /orch, a script reads the files, Claude gives a short status, you talk and it works, and every turn it writes what changed back to the files. Then the files that are the memory, the commands you type, the phrases you can say, and how sessions behave.</desc>
+  <desc id="d">One sitting: you type /orch, a script reads the files, Claude gives a short status, you talk and it works, and every turn it writes what changed back to the files. Then the files that are the memory, and the commands you type.</desc>
   <defs>
     <style>
       text { font-family: Consolas, 'Cascadia Mono', 'SFMono-Regular', Menlo, monospace; font-size: 14px; fill: #d4d4d4; }
@@ -11,7 +11,7 @@
     </style>
   </defs>
 
-  <rect width="1000" height="1060" fill="#1e1e1e"/>
+  <rect width="1000" height="768" fill="#1e1e1e"/>
 
   <!-- one sitting -->
   <text x="32" y="44" class="c"># one sitting</text>
@@ -31,7 +31,7 @@
   <!-- the files -->
   <text x="32" y="258" class="c"># the files are the memory</text>
   <text x="32" y="288" class="k">goals/G001-pottery-shop/</text>
-  <path class="t" d="M42 296V394M42 310H56M42 332H56M42 354H56M42 376H56M42 398H56"/>
+  <path class="t" d="M42 296V438M42 310H56M42 332H56M42 354H56M42 376H56M42 398H56M42 420H56M42 442H56"/>
   <text x="62" y="315">PLAN.md</text>
   <text x="62" y="337">KNOWLEDGE.md</text>
   <text x="62" y="359">GOAL.md</text>
@@ -41,46 +41,29 @@
   <text x="290" y="337">how to do it again</text>
   <text x="290" y="359">why it exists, its limits</text>
   <text x="290" y="381">what happened, a line an entry</text>
-  <text x="290" y="403">an area: NOTES.md (its own <tspan class="a">NOW</tspan> block and asks) + LOG.md</text>
-  <text x="32" y="437" class="k">top folder</text>
-  <text x="290" y="437">goal-index.md, DATES.md, context.md, INBOX.md, BACKBURNER.md</text>
-  <text x="32" y="459" class="k">ORCHESTRATOR.md</text>
-  <text x="290" y="459">the rules every session follows</text>
+  <text x="62" y="425">products/mug-set/</text>
+  <text x="62" y="447">clients/riverside-cafe/</text>
+  <text x="290" y="403">an area (a campaign): NOTES.md with its own <tspan class="a">NOW</tspan> block and asks, + LOG.md</text>
+  <text x="290" y="425">an area (a product): the same two files</text>
+  <text x="290" y="447">an area (a client): the same two files</text>
+  <text x="32" y="481" class="k">top folder</text>
+  <text x="290" y="481">goal-index.md, DATES.md, context.md, INBOX.md, BACKBURNER.md</text>
+  <text x="32" y="503" class="k">ORCHESTRATOR.md</text>
+  <text x="290" y="503">the rules every session follows</text>
 
-  <text x="32" y="496" class="c">Nothing runs between sessions. The next /orch picks up from the files.</text>
+  <text x="32" y="540" class="c">Nothing runs between sessions. The next /orch picks up from the files.</text>
 
   <!-- commands -->
-  <text x="32" y="550" class="c"># you type</text>
-  <text x="32" y="580" class="k">/orch</text>
-  <text x="290" y="580">the brief: what is due, what waits on you, each goal; then pick one</text>
-  <text x="32" y="602" class="k">/orch &lt;goal&gt;</text>
-  <text x="290" y="602">one goal by number, code name or part of its name: <tspan class="a">/orch 1</tspan>, <tspan class="a">/orch shop</tspan></text>
-  <text x="290" y="624" class="c">shows what is due today, then the goal's areas and the asks in each</text>
-  <text x="32" y="646" class="k">/orch &lt;goal&gt; &lt;area&gt;</text>
-  <text x="290" y="646">one area: <tspan class="a">/orch shop markets</tspan>, or just <tspan class="a">/orch markets</tspan></text>
-  <text x="32" y="668" class="k">/orch gl</text>
-  <text x="290" y="668">the goal list, with numbers and code names</text>
-  <text x="32" y="690" class="k">/orch help</text>
-  <text x="290" y="690">the usage card</text>
-
-  <text x="32" y="740" class="c"># or just say</text>
-  <text x="32" y="770" class="k">"what's waiting on me in shop"</text>
-  <text x="290" y="770">every ask, area by area</text>
-  <text x="32" y="792" class="k">"which sessions are open"</text>
-  <text x="290" y="792">how many are open and where (idle after 2 hours quiet)</text>
-  <text x="32" y="814" class="k">"add a goal for the garden"</text>
-  <text x="290" y="814">starts tracking something new</text>
-  <text x="32" y="836" class="k">"code name shop for 1"</text>
-  <text x="290" y="836">a shorthand for a goal; optional, offered once</text>
-  <text x="32" y="858" class="k">"trim the files"</text>
-  <text x="290" y="858">shrinks the files over their size cap; never done unasked</text>
-  <text x="32" y="880" class="k">"ship it"</text>
-  <text x="290" y="880">the go-ahead to deploy; nothing ships without it</text>
-  <text x="32" y="902" class="k">"drop this in the orch inbox"</text>
-  <text x="290" y="902">from any other session: a note the next /orch files</text>
-
-  <text x="32" y="952" class="c"># sessions</text>
-  <text x="32" y="982">Open as many as you like. Each edits only its own lines; a restore point is saved every turn.</text>
-  <text x="32" y="1004">A session moves with the talk: talk about the markets and it says "moving into markets".</text>
-  <text x="32" y="1026">A new area is made only when you say yes. Answering an ask in any way closes it.</text>
+  <text x="32" y="594" class="c"># you type</text>
+  <text x="32" y="624" class="k">/orch</text>
+  <text x="290" y="624">the brief: what is due, what waits on you, each goal; then pick one</text>
+  <text x="32" y="646" class="k">/orch &lt;goal&gt;</text>
+  <text x="290" y="646">one goal by number, code name or part of its name: <tspan class="a">/orch 1</tspan>, <tspan class="a">/orch shop</tspan></text>
+  <text x="290" y="668" class="c">shows what is due today, then the goal's areas and the asks in each</text>
+  <text x="32" y="690" class="k">/orch &lt;goal&gt; &lt;area&gt;</text>
+  <text x="290" y="690">one area: <tspan class="a">/orch shop markets</tspan>, or just <tspan class="a">/orch markets</tspan></text>
+  <text x="32" y="712" class="k">/orch gl</text>
+  <text x="290" y="712">the goal list, with numbers and code names</text>
+  <text x="32" y="734" class="k">/orch help</text>
+  <text x="290" y="734">the usage card</text>
 </svg>
